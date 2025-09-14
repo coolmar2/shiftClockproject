@@ -1,0 +1,27 @@
+%	Divide by N.
+Thie module will divide the clock by N where N is an external 10 bit number. 
+It counts down from N to 1 and then recycles to N. The number 1 is decoded and 
+used to drive terminal count (TC) output when enabled.
+
+Lab 8
+ECET 22900
+NS Widmer
+Fall 2020
+%
+SUBDESIGN divn
+(	clock, Enable, N[9..0]		:INPUT;	
+	TC									:OUTPUT;	)
+	
+VARIABLE	
+	div[9..0]			:DFF;
+BEGIN
+	div[].clk = clock;
+	IF !Enable THEn	
+		div[].d = div[].q;		-- hold
+	ELSIF div[].q == 1 THEN
+		div[].d = N[];				-- Load N
+		TC = 1;						-- activate terminal count
+	ELSE 
+		div[].d = div[].q - 1;	-- decrement count
+	END IF;
+END;

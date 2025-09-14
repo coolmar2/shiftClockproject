@@ -1,0 +1,19 @@
+|mod10down
+clockin => Reg[3].IN1
+clockin => Reg[2].IN1
+clockin => Reg[1].IN1
+clockin => Reg[0].IN1
+ena => Reg[3].IN0
+ena => Reg[2].IN0
+ena => Reg[1].IN0
+ena => Reg[0].IN0
+ena => _.IN0
+ena => done.IN0
+resetn => Reg[3].IN0
+Qout[0] <= op_3.DB_MAX_OUTPUT_PORT_TYPE
+Qout[1] <= op_3.DB_MAX_OUTPUT_PORT_TYPE
+Qout[2] <= op_3.DB_MAX_OUTPUT_PORT_TYPE
+Qout[3] <= op_3.DB_MAX_OUTPUT_PORT_TYPE
+done <= done.DB_MAX_OUTPUT_PORT_TYPE
+
+

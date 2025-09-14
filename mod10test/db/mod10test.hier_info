@@ -1,0 +1,23 @@
+|mod10test
+clockin => done~reg0.CLK
+clockin => Reg[0].CLK
+clockin => Reg[1].CLK
+clockin => Reg[2].CLK
+clockin => Reg[3].CLK
+ena => done~1.OUTPUTSELECT
+ena => Reg[3].ENA
+ena => Reg[2].ENA
+ena => Reg[1].ENA
+ena => Reg[0].ENA
+resetn => Reg[0].ACLR
+resetn => Reg[1].PRESET
+resetn => Reg[2].ACLR
+resetn => Reg[3].PRESET
+resetn => done~reg0.ENA
+Qout[0] <= Reg[0].DB_MAX_OUTPUT_PORT_TYPE
+Qout[1] <= Reg[1].DB_MAX_OUTPUT_PORT_TYPE
+Qout[2] <= Reg[2].DB_MAX_OUTPUT_PORT_TYPE
+Qout[3] <= Reg[3].DB_MAX_OUTPUT_PORT_TYPE
+done <= done~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+

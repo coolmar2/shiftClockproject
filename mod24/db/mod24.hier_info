@@ -1,0 +1,30 @@
+|mod24
+clockin => Reg[7].IN1
+clockin => Reg[6].IN1
+clockin => Reg[5].IN1
+clockin => Reg[4].IN1
+clockin => Reg[3].IN1
+clockin => Reg[2].IN1
+clockin => Reg[1].IN1
+clockin => Reg[0].IN1
+ena => Reg[7].IN0
+ena => Reg[6].IN0
+ena => Reg[5].IN0
+ena => Reg[4].IN0
+ena => Reg[3].IN0
+ena => Reg[2].IN0
+ena => Reg[1].IN0
+ena => Reg[0].IN0
+ena => _.IN0
+ena => _.IN0
+resetn => Reg[7].IN0
+Qout[0] <= Reg[0].DB_MAX_OUTPUT_PORT_TYPE
+Qout[1] <= Reg[1].DB_MAX_OUTPUT_PORT_TYPE
+Qout[2] <= Reg[2].DB_MAX_OUTPUT_PORT_TYPE
+Qout[3] <= Reg[3].DB_MAX_OUTPUT_PORT_TYPE
+Qout[4] <= Reg[4].DB_MAX_OUTPUT_PORT_TYPE
+Qout[5] <= Reg[5].DB_MAX_OUTPUT_PORT_TYPE
+Qout[6] <= Reg[6].DB_MAX_OUTPUT_PORT_TYPE
+Qout[7] <= Reg[7].DB_MAX_OUTPUT_PORT_TYPE
+
+

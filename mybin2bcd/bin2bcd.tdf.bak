@@ -1,0 +1,39 @@
+SUBDESIGN bin2bcd
+(   binary[7..0]    : INPUT;
+    BCD_10s[3..0], BCD_1s[3..0]  : OUTPUT; )
+
+VARIABLE ShiftReg[11..0] : DFF;
+VARIABLE i : INTEGER;
+
+BEGIN
+    -- Initialize shift register
+    FOR i = 0 TO 7 DO
+        ShiftReg[i].d = binary[i];
+    END FOR;
+
+    -- Double dabble algorithm
+    FOR i = 1 TO 8 DO
+        -- Shift left
+        FOR j = 11 DOWNTO 1 DO
+            ShiftReg[j].d = ShiftReg[j-1].q;
+        END FOR
+        ShiftReg[0].d = 0;
+
+        -- Adjust BCD sections if needed
+        IF ShiftReg[7..4].q >= 5 THEN
+            FOR j = 4 TO 7 DO
+                ShiftReg[j].d = ShiftReg[j].q + 3;
+            END FOR
+        END IF;
+
+        IF ShiftReg[3..0].q >= 5 THEN
+            FOR j = 0 TO 3 DO
+                ShiftReg[j].d = ShiftReg[j].q + 3;
+            END FOR
+        END IF;
+    END DO;
+
+    -- Assign output values
+    BCD_10s[] = ShiftReg[7..4].q;
+    BCD_1s[] = ShiftReg[3..0].q;
+END;

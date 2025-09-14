@@ -1,0 +1,26 @@
+%	State machine stepper driver
+This stepper driver has 3 modes: 0: Full step
+1:  half step,  2:  wave driver
+For direction dir: 0: ccw, 1: cw
+Name
+ECET 22900
+Date 
+%
+SUBDESIGN modtest
+(	clockin, ena  	:INPUT;  
+	Qout [4..0]		:OUTPUT;)
+	
+VARIABLE	Reg[4..0]	:DFF;
+					
+BEGIN
+	IF ena THEN 
+
+		Reg[].clk = clockin;
+		IF Reg[].q <23 THEN
+			Reg[].d = Reg[].q + 1;
+		ELSE Reg[].d = 0;
+		END IF;
+								
+	END IF;
+	Qout[] = Reg[].q;
+END;

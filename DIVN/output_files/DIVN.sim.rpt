@@ -1,0 +1,312 @@
+Simulator report for DIVN
+Tue Oct 06 12:07:26 2020
+Quartus II 32-bit Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Full Version
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Simulator Summary
+  3. Simulator Settings
+  4. Simulation Waveforms
+  5. Coverage Summary
+  6. Complete 1/0-Value Coverage
+  7. Missing 1-Value Coverage
+  8. Missing 0-Value Coverage
+  9. Simulator INI Usage
+ 10. Simulator Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++--------------------------------------------+
+; Simulator Summary                          ;
++-----------------------------+--------------+
+; Type                        ; Value        ;
++-----------------------------+--------------+
+; Simulation Start Time       ; 0 ps         ;
+; Simulation End Time         ; 100.0 us     ;
+; Simulation Netlist Size     ; 104 nodes    ;
+; Simulation Coverage         ;      52.88 % ;
+; Total Number of Transitions ; 2561         ;
+; Simulation Breakpoints      ; 0            ;
+; Family                      ; Cyclone II   ;
++-----------------------------+--------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Simulator Settings                                                                                                                                                                 ;
++--------------------------------------------------------------------------------------------+-----------------------------------------------------------------------+---------------+
+; Option                                                                                     ; Setting                                                               ; Default Value ;
++--------------------------------------------------------------------------------------------+-----------------------------------------------------------------------+---------------+
+; Simulation mode                                                                            ; Functional                                                            ; Timing        ;
+; Start time                                                                                 ; 0 ns                                                                  ; 0 ns          ;
+; Simulation results format                                                                  ; VWF                                                                   ;               ;
+; Vector input source                                                                        ; U:/Personal/My_Folders/Fall 2020/229/Labs/Lab 8/Quartus/DIVN/divn.vwf ;               ;
+; Add pins automatically to simulation output waveforms                                      ; On                                                                    ; On            ;
+; Check outputs                                                                              ; Off                                                                   ; Off           ;
+; Report simulation coverage                                                                 ; On                                                                    ; On            ;
+; Display complete 1/0 value coverage report                                                 ; On                                                                    ; On            ;
+; Display missing 1-value coverage report                                                    ; On                                                                    ; On            ;
+; Display missing 0-value coverage report                                                    ; On                                                                    ; On            ;
+; Detect setup and hold time violations                                                      ; Off                                                                   ; Off           ;
+; Detect glitches                                                                            ; Off                                                                   ; Off           ;
+; Disable timing delays in Timing Simulation                                                 ; Off                                                                   ; Off           ;
+; Generate Signal Activity File                                                              ; Off                                                                   ; Off           ;
+; Generate VCD File for PowerPlay Power Analyzer                                             ; Off                                                                   ; Off           ;
+; Group bus channels in simulation results                                                   ; Off                                                                   ; Off           ;
+; Preserve fewer signal transitions to reduce memory requirements                            ; On                                                                    ; On            ;
+; Trigger vector comparison with the specified mode                                          ; INPUT_EDGE                                                            ; INPUT_EDGE    ;
+; Disable setup and hold time violations detection in input registers of bi-directional pins ; Off                                                                   ; Off           ;
+; Overwrite Waveform Inputs With Simulation Outputs                                          ; Off                                                                   ;               ;
+; Perform Glitch Filtering in Timing Simulation                                              ; Auto                                                                  ; Auto          ;
++--------------------------------------------------------------------------------------------+-----------------------------------------------------------------------+---------------+
+
+
++----------------------+
+; Simulation Waveforms ;
++----------------------+
+Waveform report data cannot be output to ASCII.
+Please use Quartus II 32-bit to view the waveform report data.
+
+
++--------------------------------------------------------------------+
+; Coverage Summary                                                   ;
++-----------------------------------------------------+--------------+
+; Type                                                ; Value        ;
++-----------------------------------------------------+--------------+
+; Total coverage as a percentage                      ;      52.88 % ;
+; Total nodes checked                                 ; 104          ;
+; Total output ports checked                          ; 104          ;
+; Total output ports with complete 1/0-value coverage ; 55           ;
+; Total output ports with no 1/0-value coverage       ; 46           ;
+; Total output ports with no 1-value coverage         ; 49           ;
+; Total output ports with no 0-value coverage         ; 46           ;
++-----------------------------------------------------+--------------+
+
+
+The following table displays output ports that toggle between 1 and 0 during simulation.
++--------------------------------------------------------+
+; Complete 1/0-Value Coverage                            ;
++------------------+------------------+------------------+
+; Node Name        ; Output Port Name ; Output Port Type ;
++------------------+------------------+------------------+
+; |divn|clock      ; |divn|clock      ; out              ;
+; |divn|Enable     ; |divn|Enable     ; out              ;
+; |divn|TC         ; |divn|TC         ; pin_out          ;
+; |divn|_~24       ; |divn|_~24       ; out0             ;
+; |divn|scale[9]~0 ; |divn|scale[9]~0 ; out0             ;
+; |divn|scale[8]~1 ; |divn|scale[8]~1 ; out0             ;
+; |divn|scale[7]~2 ; |divn|scale[7]~2 ; out0             ;
+; |divn|scale[6]~3 ; |divn|scale[6]~3 ; out0             ;
+; |divn|scale[5]~4 ; |divn|scale[5]~4 ; out0             ;
+; |divn|scale[4]~5 ; |divn|scale[4]~5 ; out0             ;
+; |divn|scale[3]~6 ; |divn|scale[3]~6 ; out0             ;
+; |divn|scale[2]~7 ; |divn|scale[2]~7 ; out0             ;
+; |divn|scale[1]~8 ; |divn|scale[1]~8 ; out0             ;
+; |divn|_~34       ; |divn|_~34       ; out0             ;
+; |divn|scale[0]~9 ; |divn|scale[0]~9 ; out0             ;
+; |divn|_~36       ; |divn|_~36       ; out0             ;
+; |divn|_~37       ; |divn|_~37       ; out0             ;
+; |divn|TC~0       ; |divn|TC~0       ; out0             ;
+; |divn|_~53       ; |divn|_~53       ; out0             ;
+; |divn|_~55       ; |divn|_~55       ; out0             ;
+; |divn|_~58       ; |divn|_~58       ; out0             ;
+; |divn|_~59       ; |divn|_~59       ; out0             ;
+; |divn|_~60       ; |divn|_~60       ; out0             ;
+; |divn|_~61       ; |divn|_~61       ; out0             ;
+; |divn|_~62       ; |divn|_~62       ; out0             ;
+; |divn|_~63       ; |divn|_~63       ; out0             ;
+; |divn|_~64       ; |divn|_~64       ; out0             ;
+; |divn|_~65       ; |divn|_~65       ; out0             ;
+; |divn|_~66       ; |divn|_~66       ; out0             ;
+; |divn|_~67       ; |divn|_~67       ; out0             ;
+; |divn|_~68       ; |divn|_~68       ; out0             ;
+; |divn|scale[3]   ; |divn|scale[3]   ; regout           ;
+; |divn|scale[2]   ; |divn|scale[2]   ; regout           ;
+; |divn|scale[1]   ; |divn|scale[1]   ; regout           ;
+; |divn|scale[0]   ; |divn|scale[0]   ; regout           ;
+; |divn|op_1~0     ; |divn|op_1~0     ; out0             ;
+; |divn|op_1~1     ; |divn|op_1~1     ; out0             ;
+; |divn|op_1~2     ; |divn|op_1~2     ; out0             ;
+; |divn|op_1~3     ; |divn|op_1~3     ; out0             ;
+; |divn|op_1~4     ; |divn|op_1~4     ; out0             ;
+; |divn|op_1~5     ; |divn|op_1~5     ; out0             ;
+; |divn|op_1~6     ; |divn|op_1~6     ; out0             ;
+; |divn|op_1~7     ; |divn|op_1~7     ; out0             ;
+; |divn|op_1~8     ; |divn|op_1~8     ; out0             ;
+; |divn|op_1~9     ; |divn|op_1~9     ; out0             ;
+; |divn|op_1~10    ; |divn|op_1~10    ; out0             ;
+; |divn|op_1~12    ; |divn|op_1~12    ; out0             ;
+; |divn|op_1~13    ; |divn|op_1~13    ; out0             ;
+; |divn|op_1~15    ; |divn|op_1~15    ; out0             ;
+; |divn|op_1~16    ; |divn|op_1~16    ; out0             ;
+; |divn|op_1~18    ; |divn|op_1~18    ; out0             ;
+; |divn|op_1~19    ; |divn|op_1~19    ; out0             ;
+; |divn|op_1~21    ; |divn|op_1~21    ; out0             ;
+; |divn|op_1~22    ; |divn|op_1~22    ; out0             ;
+; |divn|op_1~24    ; |divn|op_1~24    ; out0             ;
++------------------+------------------+------------------+
+
+
+The following table displays output ports that do not toggle to 1 during simulation.
++------------------------------------------------------+
+; Missing 1-Value Coverage                             ;
++----------------+------------------+------------------+
+; Node Name      ; Output Port Name ; Output Port Type ;
++----------------+------------------+------------------+
+; |divn|N[0]     ; |divn|N[0]       ; out              ;
+; |divn|N[1]     ; |divn|N[1]       ; out              ;
+; |divn|N[2]     ; |divn|N[2]       ; out              ;
+; |divn|N[3]     ; |divn|N[3]       ; out              ;
+; |divn|N[4]     ; |divn|N[4]       ; out              ;
+; |divn|N[5]     ; |divn|N[5]       ; out              ;
+; |divn|N[6]     ; |divn|N[6]       ; out              ;
+; |divn|N[7]     ; |divn|N[7]       ; out              ;
+; |divn|N[8]     ; |divn|N[8]       ; out              ;
+; |divn|N[9]     ; |divn|N[9]       ; out              ;
+; |divn|_~1      ; |divn|_~1        ; out0             ;
+; |divn|_~12     ; |divn|_~12       ; out0             ;
+; |divn|_~13     ; |divn|_~13       ; out0             ;
+; |divn|_~14     ; |divn|_~14       ; out0             ;
+; |divn|_~15     ; |divn|_~15       ; out0             ;
+; |divn|_~16     ; |divn|_~16       ; out0             ;
+; |divn|_~17     ; |divn|_~17       ; out0             ;
+; |divn|_~18     ; |divn|_~18       ; out0             ;
+; |divn|_~19     ; |divn|_~19       ; out0             ;
+; |divn|_~20     ; |divn|_~20       ; out0             ;
+; |divn|_~21     ; |divn|_~21       ; out0             ;
+; |divn|_~25     ; |divn|_~25       ; out0             ;
+; |divn|_~26     ; |divn|_~26       ; out0             ;
+; |divn|_~27     ; |divn|_~27       ; out0             ;
+; |divn|_~28     ; |divn|_~28       ; out0             ;
+; |divn|_~29     ; |divn|_~29       ; out0             ;
+; |divn|_~30     ; |divn|_~30       ; out0             ;
+; |divn|_~31     ; |divn|_~31       ; out0             ;
+; |divn|_~32     ; |divn|_~32       ; out0             ;
+; |divn|_~33     ; |divn|_~33       ; out0             ;
+; |divn|_~47     ; |divn|_~47       ; out0             ;
+; |divn|_~48     ; |divn|_~48       ; out0             ;
+; |divn|_~49     ; |divn|_~49       ; out0             ;
+; |divn|_~50     ; |divn|_~50       ; out0             ;
+; |divn|_~51     ; |divn|_~51       ; out0             ;
+; |divn|_~52     ; |divn|_~52       ; out0             ;
+; |divn|_~54     ; |divn|_~54       ; out0             ;
+; |divn|_~56     ; |divn|_~56       ; out0             ;
+; |divn|scale[9] ; |divn|scale[9]   ; regout           ;
+; |divn|scale[8] ; |divn|scale[8]   ; regout           ;
+; |divn|scale[7] ; |divn|scale[7]   ; regout           ;
+; |divn|scale[6] ; |divn|scale[6]   ; regout           ;
+; |divn|scale[5] ; |divn|scale[5]   ; regout           ;
+; |divn|scale[4] ; |divn|scale[4]   ; regout           ;
+; |divn|op_1~11  ; |divn|op_1~11    ; out0             ;
+; |divn|op_1~14  ; |divn|op_1~14    ; out0             ;
+; |divn|op_1~17  ; |divn|op_1~17    ; out0             ;
+; |divn|op_1~20  ; |divn|op_1~20    ; out0             ;
+; |divn|op_1~23  ; |divn|op_1~23    ; out0             ;
++----------------+------------------+------------------+
+
+
+The following table displays output ports that do not toggle to 0 during simulation.
++------------------------------------------------------+
+; Missing 0-Value Coverage                             ;
++----------------+------------------+------------------+
+; Node Name      ; Output Port Name ; Output Port Type ;
++----------------+------------------+------------------+
+; |divn|N[0]     ; |divn|N[0]       ; out              ;
+; |divn|N[1]     ; |divn|N[1]       ; out              ;
+; |divn|N[2]     ; |divn|N[2]       ; out              ;
+; |divn|N[3]     ; |divn|N[3]       ; out              ;
+; |divn|N[4]     ; |divn|N[4]       ; out              ;
+; |divn|N[5]     ; |divn|N[5]       ; out              ;
+; |divn|N[6]     ; |divn|N[6]       ; out              ;
+; |divn|N[7]     ; |divn|N[7]       ; out              ;
+; |divn|N[8]     ; |divn|N[8]       ; out              ;
+; |divn|N[9]     ; |divn|N[9]       ; out              ;
+; |divn|_~12     ; |divn|_~12       ; out0             ;
+; |divn|_~13     ; |divn|_~13       ; out0             ;
+; |divn|_~14     ; |divn|_~14       ; out0             ;
+; |divn|_~15     ; |divn|_~15       ; out0             ;
+; |divn|_~16     ; |divn|_~16       ; out0             ;
+; |divn|_~17     ; |divn|_~17       ; out0             ;
+; |divn|_~19     ; |divn|_~19       ; out0             ;
+; |divn|_~21     ; |divn|_~21       ; out0             ;
+; |divn|_~25     ; |divn|_~25       ; out0             ;
+; |divn|_~26     ; |divn|_~26       ; out0             ;
+; |divn|_~27     ; |divn|_~27       ; out0             ;
+; |divn|_~28     ; |divn|_~28       ; out0             ;
+; |divn|_~29     ; |divn|_~29       ; out0             ;
+; |divn|_~30     ; |divn|_~30       ; out0             ;
+; |divn|_~31     ; |divn|_~31       ; out0             ;
+; |divn|_~32     ; |divn|_~32       ; out0             ;
+; |divn|_~33     ; |divn|_~33       ; out0             ;
+; |divn|_~47     ; |divn|_~47       ; out0             ;
+; |divn|_~48     ; |divn|_~48       ; out0             ;
+; |divn|_~49     ; |divn|_~49       ; out0             ;
+; |divn|_~50     ; |divn|_~50       ; out0             ;
+; |divn|_~51     ; |divn|_~51       ; out0             ;
+; |divn|_~52     ; |divn|_~52       ; out0             ;
+; |divn|_~54     ; |divn|_~54       ; out0             ;
+; |divn|_~56     ; |divn|_~56       ; out0             ;
+; |divn|scale[9] ; |divn|scale[9]   ; regout           ;
+; |divn|scale[8] ; |divn|scale[8]   ; regout           ;
+; |divn|scale[7] ; |divn|scale[7]   ; regout           ;
+; |divn|scale[6] ; |divn|scale[6]   ; regout           ;
+; |divn|scale[5] ; |divn|scale[5]   ; regout           ;
+; |divn|scale[4] ; |divn|scale[4]   ; regout           ;
+; |divn|op_1~11  ; |divn|op_1~11    ; out0             ;
+; |divn|op_1~14  ; |divn|op_1~14    ; out0             ;
+; |divn|op_1~17  ; |divn|op_1~17    ; out0             ;
+; |divn|op_1~20  ; |divn|op_1~20    ; out0             ;
+; |divn|op_1~23  ; |divn|op_1~23    ; out0             ;
++----------------+------------------+------------------+
+
+
++---------------------+
+; Simulator INI Usage ;
++--------+------------+
+; Option ; Usage      ;
++--------+------------+
+
+
++--------------------+
+; Simulator Messages ;
++--------------------+
+Info: *******************************************************************
+Info: Running Quartus II 32-bit Simulator
+    Info: Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Full Version
+    Info: Processing started: Tue Oct 06 12:07:25 2020
+Info: Command: quartus_sim --simulation_results_format=VWF DIVN -c DIVN
+Info (324025): Using vector source file "U:/Personal/My_Folders/Fall 2020/229/Labs/Lab 8/Quartus/DIVN/divn.vwf"
+Info (310003): Option to preserve fewer signal transitions to reduce memory requirements is enabled
+    Info (310004): Simulation has been partitioned into sub-simulations according to the maximum transition count determined by the engine. Transitions from memory will be flushed out to disk at the end of each sub-simulation to reduce memory requirements.
+Info (310002): Simulation partitioned into 1 sub-simulations
+Info (328053): Simulation coverage is      52.88 %
+Info (328052): Number of transitions in simulation is 2561
+Info (324045): Vector file DIVN.sim.vwf is saved in VWF text format. You can compress it into CVWF format in order to reduce file size. For more details please refer to the Quartus II Help.
+Info: Quartus II 32-bit Simulator was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 281 megabytes
+    Info: Processing ended: Tue Oct 06 12:07:26 2020
+    Info: Elapsed time: 00:00:01
+    Info: Total CPU time (on all processors): 00:00:01
+
+

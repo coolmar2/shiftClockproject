@@ -1,0 +1,16 @@
+SUBDESIGN bin2bcd
+(   binary[7..0]    : INPUT;
+    BCD_10s[3..0], BCD_1s[3..0]  : OUTPUT; )
+
+VARIABLE
+ i :INTEGER;
+ q :INTEGER;
+
+BEGIN
+	i = (binary[].q / 10);
+	q = 
+	
+    -- Assign output values
+    BCD_10s[] = ShiftReg[7..4].q;
+    BCD_1s[] = ShiftReg[3..0].q;
+END;

@@ -1,0 +1,57 @@
+SUBDESIGN display
+(	b7,b6,b5,b4,b3,b2						:INPUT;
+	Hund[6..0], Tens[6..0], ones[6..0]	:OUTPUT;	)
+	
+	
+VARIABLE
+
+	hund_LO[7..0], ten_LO[7..0]		:NODE;
+	bin[7..0]						:NODE;
+BEGIN
+	bin[] = (b7, b6, b5, b4, b3, 0,0);
+	IF bin[] > 99 THEN  hund[] = B"1001111";
+			hund_LO[] = bin[] - 100;
+	ELSE 				hund[] = B"1111111";
+			hund_LO[] = bin[];
+	END IF;
+	
+	IF hund_LO[] < 10		THEN 
+							IF bin[] < 100 Then TENS[] = B"1111111";	
+							ELSE				Tens[] = B"0000001";	
+							END IF;
+							ten_LO[] = hund_LO[];
+	ELSIF hund_LO[] < 20	THEN Tens[] = B"1001111";	--1
+								ten_LO[] = hund_LO[] - 10;
+	ELSIF hund_LO[] < 30	THEN Tens[] = B"0010010";	--2
+								ten_LO[] = hund_LO[] - 20;
+	ELSIF hund_LO[] < 40	THEN Tens[] = B"0000110";	--3
+								ten_LO[] = hund_LO[] - 30;
+	ELSIF hund_LO[] < 50	THEN Tens[] = B"1001100";	--4
+								ten_LO[] = hund_LO[] - 40;
+	ELSIF hund_LO[] < 60	THEN Tens[] = B"0100100";	--5
+								ten_LO[] = hund_LO[] - 50;
+	ELSIF hund_LO[] < 70	THEN Tens[] = B"0100000";	--6
+								ten_LO[] = hund_LO[] - 60;
+	ELSIF hund_LO[] < 80	THEN Tens[] = B"0001111";	--7
+								ten_LO[] = hund_LO[] - 70;
+	ELSIF hund_LO[] < 90	THEN Tens[] = B"0000000";	--8
+								ten_LO[] = hund_LO[] - 80;
+	ELSE						 Tens[] = B"0000100";	--9
+								ten_LO[] = hund_LO[] - 90;
+	END IF;
+	
+TABLE
+	ten_LO[]		=>	ones[];
+	0			=>	B"0000001";
+	1			=>	B"1001111";
+	2			=>	B"0010010";
+	3			=>	B"0000110";
+	4			=>	B"1001100";
+	5			=>	B"0100100";
+	6			=>	B"0100000";
+	7			=>	B"0001111";
+	8			=>	B"0000000";
+	9			=>	B"0000100";
+END TABLE;
+								
+END;	
